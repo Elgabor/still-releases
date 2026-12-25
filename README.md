@@ -47,4 +47,4 @@ Still blocks Mac apps. It does not filter websites or silence notifications.
 - [Support](https://stillfocustimer.app/en/support/)
 - [Privacy](https://stillfocustimer.app/en/privacy/)
 - [Terms](https://stillfocustimer.app/en/terms/)
-- Contact: l.borgato12@gmail.com
+- Contact: support@stillfocustimer.app
