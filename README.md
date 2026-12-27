@@ -1,15 +1,12 @@
 # Still for Mac
 
-Still is a free Pomodoro timer and app blocker for Mac. It replaces your Dock with a bar of the apps you choose and blocks the other apps without quitting them. No account needed.
+Still is a free focus timer and app blocker for Mac. It replaces your Dock with a bar of the apps you choose and blocks the other apps without quitting them. No account needed.
 
-This repository hosts the public downloads for Still for Mac. Each release includes the installer (`Still-<version>.dmg`). Since 0.7.0, releases also include `appcast.xml`, which Still uses to check for updates.
-
-The latest version is [Still 0.8.0, beta](https://github.com/Elgabor/still-releases/releases/tag/v0.8.0), published on 19 December 2026.
+This repository hosts the public downloads for Still for Mac. Each release has the installer, `Still-<version>.dmg`. Since 0.7.0 there is also `appcast.xml`, the signed file Still uses to check for updates.
 
 ## Download
 
-- [All releases](https://github.com/Elgabor/still-releases/releases)
-- [Still-0.8.0.dmg](https://github.com/Elgabor/still-releases/releases/download/v0.8.0/Still-0.8.0.dmg)
+- [Latest version](https://github.com/Elgabor/still-releases/releases/latest)
 - Website: [stillfocustimer.app](https://stillfocustimer.app/en/)
 
 ## Requirements
@@ -18,33 +15,45 @@ The latest version is [Still 0.8.0, beta](https://github.com/Elgabor/still-relea
 - macOS 14 Sonoma or later
 - Accessibility permission. Still needs it to manage windows and block input in the apps you leave out.
 
-Still is signed with Developer ID and notarized by Apple. The current version is a free beta, so you may run into bugs.
+Still is signed with Developer ID and notarized by Apple.
 
 ## Install
 
 1. Download the DMG and open it.
 2. Drag Still into Applications.
 3. Open Still from Applications.
-4. When Still asks, allow it in System Settings, Privacy & Security, Accessibility.
+4. When Still asks, allow it in System Settings → Privacy & Security → Accessibility.
+
+If you rely on an app for calls, health alerts or emergencies, add it to your allowed apps before you start.
+
+## What’s included
+
+Everything in Still is free: up to 3 apps per session, one focus session at a time and weekly statistics.
 
 ## Updates
 
-From version 0.7.0 you can check for updates in Still's settings. Daily checks and installing updates when you quit are optional. If you are on 0.6.1, update once by hand with the DMG.
+Check for updates in Settings → Support and updates. Daily checks and installing an update when you quit are optional.
+
+On 0.7.0 or 0.8.0? 0.9.0 has up to 3 apps per session, manual start after each break and weekly statistics only. In Settings → Updates, click “Check for Updates”, then “Done”. Install from the button above “Start focus”. If it stays on “Preparing update…”, click “Done” and quit with Command + Q, or download the DMG and replace the app.
+
+On 0.6.x? Install the latest DMG by hand.
 
 ## What Still does
 
-- Lets you set the length of focus periods and breaks. You can run a single focus or keep going automatically after each break.
+- Lets you set the length of focus sessions and breaks.
 - Replaces the Dock with a bar that shows only the apps you choose.
-- Hides the other apps and blocks clicks and typing in them, without quitting them, so a render or a file transfer can keep running.
+- Hides the other apps and blocks clicks and typing in them, without quitting them, so a render or a file transfer can keep running. Finder, System Settings and a few Apple utilities always stay available.
 - Shows your goal and a button back to your work if you open an app you left out.
-- Unlocks your Mac with Control + Option + Esc.
-- Saves your goals, to-dos and focus history on your Mac. You can see gems, levels and streaks in History.
+- Unlocks your Mac with the emergency shortcut shown in Still.
+- Saves your goals, to-dos and focus history on your Mac. You can see your gems, levels and streaks in Progress.
 
 Still blocks Mac apps. It does not filter websites or silence notifications.
 
 ## Support
 
-- [Support](https://stillfocustimer.app/en/support/)
-- [Privacy](https://stillfocustimer.app/en/privacy/)
+- Questions and security reports: [support@stillfocustimer.app](mailto:support@stillfocustimer.app)
+- [Answers to common questions](https://stillfocustimer.app/en/#help)
+- [Privacy](https://stillfocustimer.app/en/privacy/) and [how to report a security flaw](https://stillfocustimer.app/en/privacy/#security)
 - [Terms](https://stillfocustimer.app/en/terms/)
-- Contact: support@stillfocustimer.app
+
+Apple, Finder, Mac and macOS are trademarks of Apple Inc. Still is independent of Apple.
