@@ -68,7 +68,7 @@ This repository hosts the [latest release](https://github.com/Elgabor/still-rele
 
 ## Support
 
-When a new feature ships, [get an example and a download link by email](https://stillfocustimer.app/en/#news).
+When a new feature comes out, [get an example to try by email](https://stillfocustimer.app/en/#news).
 
 Questions and security reports go to [support@stillfocustimer.app](mailto:support@stillfocustimer.app).
 
