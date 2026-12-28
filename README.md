@@ -24,7 +24,7 @@ Requires Apple silicon and macOS 14 Sonoma or later. Still is signed with Develo
 
 1. Open the downloaded DMG and drag Still into **Applications**.
 2. Open Still from **Applications**.
-3. When prompted, allow Still in **System Settings → Privacy & Security → Accessibility**. This lets Still manage windows and block input in excluded apps.
+3. When prompted, allow Still in **System Settings → Privacy & Security → Accessibility**. This lets Still manage windows and block input in excluded apps. On macOS 27.3 the list is called **System & App Protection Override**: click **+**, choose Still, then **Override System Protections**, not **Choose Apps**. [Step by step](https://stillfocustimer.app/en/#macos-27).
 
 ## Common questions
 
