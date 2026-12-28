@@ -1,59 +1,77 @@
 # Still for Mac
 
-Still is a free focus timer and app blocker for Mac. It replaces your Dock with a bar of the apps you choose and blocks the other apps without quitting them. No account needed.
+Still is a **free focus timer and app blocker for Mac** that helps you write, study or code without switching to chat. It replaces the Dock with your chosen apps and blocks the others without quitting them.
 
-This repository hosts the public downloads for Still for Mac. Each release has the installer, `Still-<version>.dmg`. Since 0.7.0 there is also `appcast.xml`, the signed file Still uses to check for updates.
+## [Download Still for Mac](https://stillfocustimer.app/en/)
 
-## Download
+Allow the apps you need for calls, health and emergencies.
 
-- [Latest version](https://github.com/Elgabor/still-releases/releases/latest)
-- Website: [stillfocustimer.app](https://stillfocustimer.app/en/)
+![Still with a 25-minute timer and two apps selected](https://stillfocustimer.app/demo/still.en.jpg)
 
-## Requirements
+## How it works
 
-- A Mac with Apple silicon
-- macOS 14 Sonoma or later
-- Accessibility permission. Still needs it to manage windows and block input in the apps you leave out.
+1. **Set a goal** like “Finish this page.” Set your session and break lengths.
+2. **Pick up to 3 apps.** Choose your editor and notes app. Leave chat out. Click **Start focus**. The timer appears in the menu bar.
+3. **Write.** If you switch to chat, Still shows your goal and a button back to your editor. Press **Esc** on your break to use chat again.
 
-Still is signed with Developer ID and notarized by Apple.
+Unlock anytime with the emergency shortcut shown in Still, usually **Control + Option + Esc**. Finder, System Settings and some Apple utilities stay available.
 
-## Install
+All features are free. No account needed. Run one session at a time and see weekly statistics. Goals, to-dos and focus history stay on your Mac. **Progress** shows gems, levels and streaks.
 
-1. Download the DMG and open it.
-2. Drag Still into Applications.
-3. Open Still from Applications.
-4. When Still asks, allow it in System Settings → Privacy & Security → Accessibility.
+## Requirements and installation
 
-If you rely on an app for calls, health alerts or emergencies, add it to your allowed apps before you start.
+Requires Apple silicon and macOS 14 Sonoma or later. Still is signed with Developer ID and notarized by Apple.
 
-## What’s included
+1. Open the downloaded DMG and drag Still into **Applications**.
+2. Open Still from **Applications**.
+3. When prompted, allow Still in **System Settings → Privacy & Security → Accessibility**. This lets Still manage windows and block input in excluded apps.
 
-Everything in Still is free: up to 3 apps per session, one focus session at a time and weekly statistics.
+## Common questions
+
+**Can I block Mac apps without quitting them?**
+
+Yes. Still hides their windows and blocks clicks and typing. A render or file transfer can keep running. [Try it with an unsent message](https://stillfocustimer.app/en/guides/block-mac-apps-without-quitting/).
+
+**How do I hide distracting apps in the Dock?**
+
+Start a session to replace the Dock with a bar of your chosen apps. [See how the bar works](https://stillfocustimer.app/en/guides/hide-dock-apps-while-focusing-mac/).
+
+**Does Still block websites?**
+
+No. If you allow your browser, all its tabs stay accessible. [Compare free Mac focus timers](https://stillfocustimer.app/en/guides/free-focus-timers-mac/).
+
+**Does Still silence notifications?**
+
+No. Still blocks access to apps while Apple Focus controls notifications. [See how they work together](https://stillfocustimer.app/en/guides/apple-focus-or-still/).
+
+**Can a coding agent keep working while I write?**
+
+Yes, in a separate app that Still can hide. The agent waits if it needs your approval. [Try the release notes example](https://stillfocustimer.app/en/guides/write-while-a-coding-agent-works/).
 
 ## Updates
 
-Check for updates in Settings → Support and updates. Daily checks and installing an update when you quit are optional.
+Open **Settings → Support and updates → Check for Updates**. Daily checks and automatic installation when you quit are optional.
 
-On 0.7.0 or 0.8.0? 0.9.0 has up to 3 apps per session, manual start after each break and weekly statistics only. In Settings → Updates, click “Check for Updates”, then “Done”. Install from the button above “Start focus”. If it stays on “Preparing update…”, click “Done” and quit with Command + Q, or download the DMG and replace the app.
+### Updating from 0.7.0 or 0.8.0
 
-On 0.6.x? Install the latest DMG by hand.
+In 0.9.0, you can choose up to 3 apps per session. Start the next session manually after each break. Statistics are limited to the weekly view.
 
-## What Still does
+1. Open **Settings → Updates**. Click **Check for Updates**, then **Done**.
+2. Install the update using the button above **Start focus**.
+3. If you’re stuck on **Preparing update…**, click **Done** and quit Still with **Command + Q**. Alternatively, download the latest DMG and replace Still in **Applications**.
 
-- Lets you set the length of focus sessions and breaks.
-- Replaces the Dock with a bar that shows only the apps you choose.
-- Hides the other apps and blocks clicks and typing in them, without quitting them, so a render or a file transfer can keep running. Finder, System Settings and a few Apple utilities always stay available.
-- Shows your goal and a button back to your work if you open an app you left out.
-- Unlocks your Mac with the emergency shortcut shown in Still.
-- Saves your goals, to-dos and focus history on your Mac. You can see your gems, levels and streaks in Progress.
+### Updating from 0.6.x
 
-Still blocks Mac apps. It does not filter websites or silence notifications.
+Install the latest DMG manually using the installation steps above.
+
+This repository hosts the [latest release](https://github.com/Elgabor/still-releases/releases/latest). Each release includes `Still-<version>.dmg`. Since 0.7.0, releases also include `appcast.xml`, the signed feed Still uses to check for updates.
 
 ## Support
 
-- Questions and security reports: [support@stillfocustimer.app](mailto:support@stillfocustimer.app)
-- [Answers to common questions](https://stillfocustimer.app/en/#help)
-- [Privacy](https://stillfocustimer.app/en/privacy/) and [how to report a security flaw](https://stillfocustimer.app/en/privacy/#security)
-- [Terms](https://stillfocustimer.app/en/terms/)
+When a new feature ships, [get an example and a download link by email](https://stillfocustimer.app/en/#news).
+
+Questions and security reports go to [support@stillfocustimer.app](mailto:support@stillfocustimer.app).
+
+[Help](https://stillfocustimer.app/en/#help) · [Privacy](https://stillfocustimer.app/en/privacy/) · [Report a security flaw](https://stillfocustimer.app/en/privacy/#security) · [Terms](https://stillfocustimer.app/en/terms/)
 
 Apple, Finder, Mac and macOS are trademarks of Apple Inc. Still is independent of Apple.
